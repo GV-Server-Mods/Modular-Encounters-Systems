@@ -98,6 +98,15 @@ Below are the tags you are able to use in your Trigger Profiles. Please note tha
 |Compatible Types:|`All`|
 |Multiple Tag Allowed:|No|
 
+<!--Tags  -->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Tags|
+|:----|:----|
+|Tag Format:|`[Tags:Value]`|
+|Description:|This tag specifies a Trigger Tag for this Trigger Profile. Actions such as `EnableTriggerTags` or `ManuallyActivatedTriggerTags` affect every Trigger on the current NPC that has a matching Trigger Tag.|
+|Allowed Values:|Any text/string excluding `:`, `[`, `]`|
+|Compatible Types:|`All`|
+|Multiple Tag Allowed:|Yes|
+
 <!--TargetDistance  -->
 |Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|TargetDistance|
 |:----|:----|

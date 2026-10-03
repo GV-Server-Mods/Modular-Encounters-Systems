@@ -1423,6 +1423,14 @@ This section contains actions that allow you to change properties of Triggers on
 |Allowed Values:|Any text/string excluding `:`, `[`, `]`|
 |Multiple Tag Allowed:|Yes|
 
+<!--ResetTriggerCooldownTags  -->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|ResetTriggerCooldownTags|
+|:----|:----|
+|Tag Format:|`[ResetTriggerCooldownTags:Value]`|
+|Description:|This tag specifies a Trigger Tag. All Trigger Profiles with a matching Trigger Tag will have their cooldown timer reset.|
+|Allowed Values:|Any text/string excluding `:`, `[`, `]`|
+|Multiple Tag Allowed:|Yes|
+
 <!--EnableTriggers  -->
 |Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|EnableTriggers|
 |:----|:----|
@@ -1436,6 +1444,14 @@ This section contains actions that allow you to change properties of Triggers on
 |:----|:----|
 |Tag Format:|`[EnableTriggerNames:Value]`|
 |Description:|This tag specifies a name of a Trigger Profile that should have be Enabled.|
+|Allowed Values:|Any text/string excluding `:`, `[`, `]`|
+|Multiple Tag Allowed:|Yes|
+
+<!--EnableTriggerTags  -->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|EnableTriggerTags|
+|:----|:----|
+|Tag Format:|`[EnableTriggerTags:Value]`|
+|Description:|This tag specifies a Trigger Tag. All Trigger Profiles with a matching Trigger Tag will be Enabled.|
 |Allowed Values:|Any text/string excluding `:`, `[`, `]`|
 |Multiple Tag Allowed:|Yes|
 
@@ -1455,6 +1471,14 @@ This section contains actions that allow you to change properties of Triggers on
 |Allowed Values:|Any text/string excluding `:`, `[`, `]`|
 |Multiple Tag Allowed:|Yes|
 
+<!--DisableTriggerTags  -->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|DisableTriggerTags|
+|:----|:----|
+|Tag Format:|`[DisableTriggerTags:Value]`|
+|Description:|This tag specifies a Trigger Tag. All Trigger Profiles with a matching Trigger Tag will be Disabled.|
+|Allowed Values:|Any text/string excluding `:`, `[`, `]`|
+|Multiple Tag Allowed:|Yes|
+
 <!--ManuallyActivateTrigger  -->
 |Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|ManuallyActivateTrigger|
 |:----|:----|
@@ -1468,6 +1492,14 @@ This section contains actions that allow you to change properties of Triggers on
 |:----|:----|
 |Tag Format:|`[ManuallyActivatedTriggerNames:Value]`|
 |Description:|This tag specifies a name of a Trigger Profile that should be Manually Triggered.|
+|Allowed Values:|Any text/string excluding `:`, `[`, `]`|
+|Multiple Tag Allowed:|Yes|
+
+<!--ManuallyActivatedTriggerTags  -->
+|Tag:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|ManuallyActivatedTriggerTags|
+|:----|:----|
+|Tag Format:|`[ManuallyActivatedTriggerTags:Value]`|
+|Description:|This tag specifies a Trigger Tag. All Trigger Profiles with a matching Trigger Tag will be Manually Triggered.|
 |Allowed Values:|Any text/string excluding `:`, `[`, `]`|
 |Multiple Tag Allowed:|Yes|
 
