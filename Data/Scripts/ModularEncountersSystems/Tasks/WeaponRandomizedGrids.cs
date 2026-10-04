@@ -80,7 +80,7 @@ namespace ModularEncountersSystems.Tasks {
 
 			APIs.Shields.GetLastAttackers(_shield, _lastAttackers);
 
-			for (int i = 0; i > _lastAttackers.Count; i++) {
+			for (int i = 0; i < _lastAttackers.Count; i++) {
 
 				var data = _lastAttackers[i];
 
